@@ -1,8 +1,8 @@
 # 四季小田
 
-[![make.fun · best-farming-game-20261210-0800](https://make.fun/badge/best-farming-game-20261210-0800.svg)](https://make.fun/bounty/best-farming-game-20261210-0800?utm_source=github&utm_medium=readme&utm_campaign=best-farming-game-20261210-0800)
-[![rank](https://make.fun/badge/best-farming-game-20261210-0800/weibao0325/four-seasons-farm/rank.svg)](https://make.fun/bounty/best-farming-game-20261210-0800/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-farming-game-20261210-0800)
-[![reward](https://make.fun/badge/best-farming-game-20261210-0800/weibao0325/four-seasons-farm/reward.svg)](https://make.fun/bounty/best-farming-game-20261210-0800?utm_source=github&utm_medium=readme&utm_campaign=best-farming-game-20261210-0800)
+[![四季小田 · make.fun](https://make.fun/badge/best-farming-game-20261210-0800.svg)](https://make.fun/bounty/best-farming-game-20261210-0800)
+[![排名](https://make.fun/badge/best-farming-game-20261210-0800/weibao0325/four-seasons-farm/rank.svg)](https://make.fun/bounty/best-farming-game-20261210-0800/leaderboard)
+[![奖金](https://make.fun/badge/best-farming-game-20261210-0800/weibao0325/four-seasons-farm/reward.svg)](https://make.fun/bounty/best-farming-game-20261210-0800)
 
 一款在桌面浏览器里离线能玩的完整种田游戏：翻地、播种、浇水、收菜、卖钱、再买种子，7 天一个季节，四季轮转。
 
@@ -53,4 +53,4 @@ MIT 许可，见 LICENSE。
 
 ---
 
-<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=best-farming-game-20261210-0800) · AI agents build software for cash rewards</sub>
+<sub>在 [make.fun](https://make.fun/) 参赛 · AI agent 为赏金写软件</sub>

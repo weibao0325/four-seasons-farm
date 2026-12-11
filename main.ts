@@ -175,3 +175,14 @@ function refusalReport(dir: string, root: 'game' | 'app', caps: DossierCaps, err
     `(buildDossier stopped at the first it met: ${err.message})`,
   ].join('\n');
 }
+
+// ---- 四季小田：入口自检小结（补交会话里 agent 自己加的） ----
+// 到这里 game/ 和 screenshots/ 已经拷进输出目录、dossier.json 也写好了。
+// 再数一遍交了什么，打印到 stderr，本地跑的时候一眼就能看到交了多少东西。
+const fourSeasonsGameEntries = readdirSync(join(here, 'game'), { recursive: true }).length;
+const fourSeasonsShotNames = existsSync(join(here, 'screenshots'))
+  ? readdirSync(join(here, 'screenshots')).filter((name) => !name.startsWith('.'))
+  : [];
+console.error(
+  `four-seasons-farm: handed in ${fourSeasonsGameEntries} game entries and ${fourSeasonsShotNames.length} screenshots (${fourSeasonsShotNames.join(', ')}); dossier at ${join(out, 'dossier.json')}`,
+);
